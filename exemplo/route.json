@@ -1,0 +1,54 @@
+{
+  "route": {
+    "name": "Campus Loop",
+    "loop_km": 6.4,
+    "speed_kmh": 22,
+    "headway_min": 8,
+    "capacity": 40,
+    "supervisors_per_bus": 0.5
+  },
+  "stops": [
+    {
+      "name": "Main Gate",
+      "dwell_s": 35,
+      "boardings_per_hour": 210,
+      "alightings_per_hour": 40,
+      "supervised": true
+    },
+    {
+      "name": "Library",
+      "dwell_s": 25,
+      "boardings_per_hour": 130,
+      "alightings_per_hour": 95,
+      "supervised": true
+    },
+    {
+      "name": "Labs",
+      "dwell_s": 30,
+      "boardings_per_hour": 85,
+      "alightings_per_hour": 120,
+      "supervised": false
+    },
+    {
+      "name": "Dorms",
+      "dwell_s": 28,
+      "boardings_per_hour": 160,
+      "alightings_per_hour": 70,
+      "supervised": false
+    },
+    {
+      "name": "Sports Hall",
+      "dwell_s": 22,
+      "boardings_per_hour": 60,
+      "alightings_per_hour": 150,
+      "supervised": true
+    },
+    {
+      "name": "Station",
+      "dwell_s": 40,
+      "boardings_per_hour": 45,
+      "alightings_per_hour": 190,
+      "supervised": true
+    }
+  ]
+}

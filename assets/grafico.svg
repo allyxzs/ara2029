@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 354" font-family="sans-serif">
+<rect width="760" height="354" rx="24" fill="#0b0f1a"/>
+<text x="28" y="42" font-size="24" font-weight="bold" fill="#f8fafc">ARA 2029 — Autonomous Bus Scenario Planner</text>
+<text x="28" y="82" font-size="14" fill="#cbd5e1">Dorms</text>
+<rect x="250" y="66" width="420" height="18" rx="9" fill="#1e293b"/>
+<rect x="250" y="66" width="227.9" height="18" rx="9" fill="#f59e0b"/>
+<text x="682" y="82" font-size="14" fill="#f8fafc">54.3</text>
+<text x="28" y="126" font-size="14" fill="#cbd5e1">Labs</text>
+<rect x="250" y="110" width="420" height="18" rx="9" fill="#1e293b"/>
+<rect x="250" y="110" width="232.6" height="18" rx="9" fill="#f59e0b"/>
+<text x="682" y="126" font-size="14" fill="#f8fafc">55.4</text>
+<text x="28" y="170" font-size="14" fill="#cbd5e1">Station</text>
+<rect x="250" y="154" width="420" height="18" rx="9" fill="#1e293b"/>
+<rect x="250" y="154" width="233.6" height="18" rx="9" fill="#f59e0b"/>
+<text x="682" y="170" font-size="14" fill="#f8fafc">55.6</text>
+<text x="28" y="214" font-size="14" fill="#cbd5e1">Main Gate</text>
+<rect x="250" y="198" width="420" height="18" rx="9" fill="#1e293b"/>
+<rect x="250" y="198" width="246.8" height="18" rx="9" fill="#f59e0b"/>
+<text x="682" y="214" font-size="14" fill="#f8fafc">58.8</text>
+<text x="28" y="258" font-size="14" fill="#cbd5e1">Library</text>
+<rect x="250" y="242" width="420" height="18" rx="9" fill="#1e293b"/>
+<rect x="250" y="242" width="301.9" height="18" rx="9" fill="#f59e0b"/>
+<text x="682" y="258" font-size="14" fill="#f8fafc">71.9</text>
+<text x="28" y="302" font-size="14" fill="#cbd5e1">Sports Hall</text>
+<rect x="250" y="286" width="420" height="18" rx="9" fill="#1e293b"/>
+<rect x="250" y="286" width="309.8" height="18" rx="9" fill="#f59e0b"/>
+<text x="682" y="302" font-size="14" fill="#f8fafc">73.8</text>
+</svg>
